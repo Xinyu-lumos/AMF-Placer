@@ -1,0 +1,21 @@
+# Build output
+build/
+*.o
+*.a
+*.exe
+
+# Third-party libraries (large)
+src/lib/3rdParty/
+
+# IDE
+.vscode/
+
+# Doxygen
+doc/pages/
+doc/img/
+doc/paper/
+
+# Temp
+*.tmp
+*.log
+Doxyfile
